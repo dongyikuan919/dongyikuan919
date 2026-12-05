@@ -36,17 +36,6 @@ Java 后端开发，长期做业务系统、接口集成、后台能力建设。
 - [smallmain/vscode-unify-chat-provider#210](https://github.com/smallmain/vscode-unify-chat-provider/pull/210)：支持 New API 额度转换配置，已合并。
 - [open-webui/mcpo#298](https://github.com/open-webui/mcpo/pull/298)：处理 MCP session cancellation 导致的 stale session 问题，等待维护者 review。
 
-## 合作方式
-
-适合先从小需求开始：
-
-- AI/API 问题排查
-- 一个接口或一个工具脚本
-- 一个现有流程自动化
-- 一个后台功能增强
-
-如果需求还不清楚，可以先描述你现在卡在哪里、已有系统是什么、希望最终自动完成什么动作。我会先判断能不能做、工作量大概多大，再决定是否继续。
-
 ## 联系
 
 - GitHub: [dongyikuan919](https://github.com/dongyikuan919)
