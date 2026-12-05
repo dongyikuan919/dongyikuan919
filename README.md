@@ -1,42 +1,32 @@
-# 董艺宽
+# 董艺宽 · Yikuan Dong
 
-Java 后端开发，长期做业务系统、接口集成、后台能力建设。现在主要接 **AI 工具落地、自动化脚本、系统接入 AI 能力** 这类小到中型需求。
+**Java 后端开发｜AI 接口集成与流程自动化**  
+**Java Backend Developer | AI Integration & Workflow Automation**
 
-我更适合处理“已经有明确痛点，需要尽快做出可用结果”的任务，而不是只停留在概念方案。
+我帮已有业务系统接入 AI、打通第三方接口，或把重复的文档处理做成可运行的工具。适合已有明确需求，希望先做一个可验收版本的团队。
 
-## 可以接的活
+I help teams add AI to existing applications, integrate third-party APIs, and automate repetitive document workflows.
 
-- **AI 接口接入**：OpenAI、Claude、DeepSeek、通义、智谱等模型 API 接入，封装业务接口，处理鉴权、限流、重试、日志、异常兜底。
-- **企业机器人/工作流**：钉钉、企业微信、飞书、邮件、GitHub、MCP 工具联动，让现有流程自动化。
-- **文档与办公自动化**：Word/PDF/Excel 解析、批量转换、Markdown 生成、周报/月报生成、数据清洗。
-- **老系统加 AI 功能**：给已有后台加 AI 总结、AI 生成说明、AI 查询、AI 客服、AI SQL/报表辅助。
-- **接口联调与问题排查**：第三方 API、MCP Server、OAuth、回调、Webhook、异步任务、部署问题。
-- **Java 后端小功能**：Spring Boot 接口开发、定时任务、数据同步、后台管理功能、脚本工具。
+## 可以合作的方向
 
-## 我能交付什么
+- **Java / Spring Boot 接口集成**：第三方 API、回调、数据同步，处理鉴权、重试和异常。
+- **AI 功能接入**：在现有系统里加入摘要、文档处理或知识库问答，从一个具体场景开始。
+- **文档自动化**：批量处理 Word、PPT 和 PDF，输出供后续流程使用的结构化文本。
 
-- 能运行的代码，而不是只有文档。
-- 清楚的接口说明、配置说明、启动方式。
-- 必要的错误处理、日志和边界情况。
-- 小需求优先快速交付，复杂需求先拆成可验收的小阶段。
+交付包括可运行的代码、启动与配置说明，以及关键流程的验收步骤。
 
-## 近期关注方向
+## 公开贡献 / Selected Open Source Work
 
-- MCP / AI Agent 工具链
-- RAG 与企业知识库
-- AI + 办公自动化
-- AI 接入传统业务系统
-- GitHub 开源项目问题修复
+- **[InsForge #1957](https://github.com/InsForge/InsForge/pull/1957) · 已合并 / Merged**：统一对象列表接口的返回结构和时间格式。Aligned the storage list API’s response schema and timestamp format.
+- **[VS Code Unify Chat Provider #210](https://github.com/smallmain/vscode-unify-chat-provider/pull/210) · 已合并 / Merged**：让 New API 额度换算可配置，同时保留默认行为。Made New API quota conversion configurable without changing the default behavior.
+- **[Claude Codex API #21](https://github.com/4xian/claude-codex-api/pull/21) · 已合并 / Merged**：修复 Unix 环境变量的引号处理，避免特殊字符改变配置值。Fixed Unix shell quoting so configuration values are preserved.
+- **[Microsoft MarkItDown #2938](https://github.com/microsoft/markitdown/pull/2938) · 已提交 / Open**：修复 PPTX 图表标签转换成 Markdown 时破坏表格结构的问题。Proposed a fix for PPTX chart labels breaking Markdown table formatting.
 
-## 开源参与
+**在做 / In development:** [devdocs-rag](https://github.com/dongyikuan919/devdocs-rag) 是一个基于 Java / Spring AI 的知识库问答项目。目前已整理中文资料和来源记录，问答应用仍在开发。
 
-近期参与过一些开源项目的问题定位与修复，包括：
+## 联系 / Contact
 
-- [4xian/claude-codex-api#21](https://github.com/4xian/claude-codex-api/pull/21)：修复 Unix 环境变量 shell quoting 问题，已合并。
-- [smallmain/vscode-unify-chat-provider#210](https://github.com/smallmain/vscode-unify-chat-provider/pull/210)：支持 New API 额度转换配置，已合并。
-- [open-webui/mcpo#298](https://github.com/open-webui/mcpo/pull/298)：处理 MCP session cancellation 导致的 stale session 问题，等待维护者 review。
+- Gmail: [dongyikuan01@gmail.com](mailto:dongyikuan01@gmail.com)
+- 网易邮箱: [18511460392@163.com](mailto:18511460392@163.com)
 
-## 联系
-
-- GitHub: [dongyikuan919](https://github.com/dongyikuan919)
-- email: 18511460392@163.com
+欢迎发我现有系统的技术栈、想解决的问题和期望交付物。不用先写完整需求。
