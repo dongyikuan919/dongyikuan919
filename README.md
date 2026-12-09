@@ -17,6 +17,8 @@ I help teams add AI to existing applications, integrate third-party APIs, and au
 
 ## 公开贡献 / Selected Open Source Work
 
+- **[七天签到 · Seven Day Check-in](https://github.com/dongyikuan919/seven-day-checkin)** 为 JDK 8 / Spring Boot 2.7 应用提供签到、补签和可运行的示例。A daily check-in starter with make-up check-ins and a runnable demo.
+
 - **[InsForge #1957](https://github.com/InsForge/InsForge/pull/1957) · 已合并 / Merged**：统一对象列表接口的返回结构和时间格式。Aligned the storage list API’s response schema and timestamp format.
 - **[VS Code Unify Chat Provider #210](https://github.com/smallmain/vscode-unify-chat-provider/pull/210) · 已合并 / Merged**：让 New API 额度换算可配置，同时保留默认行为。Made New API quota conversion configurable without changing the default behavior.
 - **[Claude Codex API #21](https://github.com/4xian/claude-codex-api/pull/21) · 已合并 / Merged**：修复 Unix 环境变量的引号处理，避免特殊字符改变配置值。Fixed Unix shell quoting so configuration values are preserved.
